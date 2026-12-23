@@ -1,7 +1,3 @@
-// Remotely controlling home appliances through
-// 1) Bluetooth Mode (default)
-// 2) Manual Mode
-
 #include<lpc21xx.h>
 #include "header.h"
 
